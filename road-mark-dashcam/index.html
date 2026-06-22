@@ -2,17 +2,347 @@
 <html lang="ko">
 <head>
     <meta charset="UTF-8">
-    <title>개인정보처리방침</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Road Mark Dashcam 개인정보처리방침</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --text: #1f2937;
+            --muted: #4b5563;
+            --border: #e5e7eb;
+            --background: #ffffff;
+            --accent: #2563eb;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: var(--background);
+            color: var(--text);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+            line-height: 1.7;
+        }
+
+        main {
+            width: min(920px, calc(100% - 32px));
+            margin: 0 auto;
+            padding: 48px 0 72px;
+        }
+
+        h1 {
+            margin: 0 0 16px;
+            font-size: clamp(2rem, 5vw, 3rem);
+            line-height: 1.2;
+            letter-spacing: 0;
+        }
+
+        h2 {
+            margin: 44px 0 12px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            font-size: 1.35rem;
+            line-height: 1.35;
+            letter-spacing: 0;
+        }
+
+        p {
+            margin: 0 0 14px;
+        }
+
+        ul {
+            margin: 0 0 18px;
+            padding-left: 1.4rem;
+        }
+
+        li {
+            margin: 6px 0;
+        }
+
+        a {
+            color: var(--accent);
+            overflow-wrap: anywhere;
+        }
+
+        .meta {
+            margin: 0 0 28px;
+            color: var(--muted);
+        }
+
+        .meta p {
+            margin: 4px 0;
+        }
+
+        .intro {
+            margin-bottom: 28px;
+            font-size: 1.03rem;
+        }
+
+        @media (max-width: 640px) {
+            main {
+                width: min(100% - 24px, 920px);
+                padding: 32px 0 56px;
+            }
+
+            h2 {
+                margin-top: 36px;
+            }
+        }
+    </style>
 </head>
 <body>
-    <h1>개인정보처리방침</h1>
+    <main>
+        <h1>Road Mark Dashcam 개인정보처리방침</h1>
 
-    <p>본 앱은...</p>
+        <section class="meta" aria-label="기본 정보">
+            <p>시행일: 2026.01.01</p>
+            <p>개발자: nlbo.developer</p>
+            <p>문의: <a href="mailto:nlbo.developer@gmail.com">nlbo.developer@gmail.com</a></p>
+        </section>
 
-    <h2>수집하는 정보</h2>
-    <p>GPS 위치 정보, 카메라 권한...</p>
+        <section class="intro">
+            <p>Road Mark Dashcam은 사용자의 주행 영상을 녹화하고, 위치 정보와 녹화 정보를 함께 관리할 수 있도록 제공되는 안드로이드 대시캠 앱입니다.</p>
+            <p>본 개인정보처리방침은 Road Mark Dashcam이 어떤 정보를 접근, 생성, 저장, 사용, 공유하는지 설명합니다.</p>
+        </section>
 
-    <h2>문의처</h2>
-    <p>nlbo.developer@gmail.com</p>
+        <section>
+            <h2>1. 수집 또는 접근하는 정보</h2>
+            <p>Road Mark Dashcam은 앱 기능 제공을 위해 다음 정보에 접근하거나 기기 내에 생성할 수 있습니다.</p>
+            <ul>
+                <li>카메라 영상: 주행 영상을 MP4 파일로 녹화하기 위해 사용됩니다.</li>
+                <li>위치 정보: 영상 HUD, GPS 로그, 클립 위치, 주소 표시를 위해 사용됩니다.</li>
+                <li>영상 및 클립 파일: 사용자가 녹화하거나 추출한 영상 파일입니다.</li>
+                <li>GPS 로그 및 줌 이벤트 정보: 영상 재생, 클립 추출, 위치 확인 기능을 위해 사용됩니다.</li>
+                <li>앱 설정 정보: 녹화 품질, 저장 공간 한도, 언어, HUD 표시 여부 등 앱 설정을 저장하기 위해 사용됩니다.</li>
+                <li>광고 관련 정보: Google Mobile Ads SDK가 광고 제공, 광고 측정, 부정 사용 방지 등을 위해 기기 식별자, 광고 ID, IP 주소, 앱 상호작용 정보, 진단 정보를 처리할 수 있습니다.</li>
+            </ul>
+            <p>Road Mark Dashcam은 회원가입이나 로그인을 요구하지 않습니다.</p>
+        </section>
+
+        <section>
+            <h2>2. 정보의 이용 목적</h2>
+            <p>Road Mark Dashcam은 위 정보를 다음 목적에만 사용합니다.</p>
+            <ul>
+                <li>주행 영상 녹화 및 저장</li>
+                <li>영상 위에 시간과 GPS 정보를 표시하는 HUD 제공</li>
+                <li>GPS 로그, 위치, 주소 정보 표시</li>
+                <li>줌 이벤트 기록 및 이벤트 기반 클립 추출</li>
+                <li>원본 영상과 추출 클립 관리</li>
+                <li>영상 삭제, 공유, 갤러리 내보내기</li>
+                <li>저장 공간 한도 관리 및 오래된 영상 정리</li>
+                <li>앱 설정 저장</li>
+                <li>광고 표시, 광고 성과 측정, 광고 부정 사용 방지</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>3. 기기 내 저장</h2>
+            <p>주행 영상, 추출 클립, GPS 로그, 줌 이벤트, 앱 설정은 기본적으로 사용자의 기기 안에 저장됩니다.</p>
+            <p>개발자는 사용자의 주행 영상, GPS 로그, 추출 클립을 개발자가 운영하는 서버로 업로드하지 않습니다.</p>
+            <p>사용자는 앱 안에서 저장된 영상과 클립을 삭제할 수 있습니다. 앱을 삭제하면 앱의 로컬 데이터도 기기에서 제거될 수 있습니다. 단, 사용자가 갤러리로 내보낸 파일이나 다른 앱으로 공유한 파일은 해당 위치 또는 대상 앱의 정책에 따라 별도로 보관될 수 있습니다.</p>
+        </section>
+
+        <section>
+            <h2>4. 정보의 공유</h2>
+            <p>Road Mark Dashcam은 사용자의 주행 영상이나 위치 로그를 개발자가 직접 제3자에게 판매하거나 제공하지 않습니다.</p>
+            <p>다만 다음 경우에는 정보가 외부 앱 또는 서비스로 전달될 수 있습니다.</p>
+            <ul>
+                <li>사용자가 영상 공유 기능을 직접 실행한 경우</li>
+                <li>사용자가 갤러리 내보내기 기능을 직접 실행한 경우</li>
+                <li>사용자가 지도 앱, 재생 앱, 공유 대상 앱 등 외부 앱을 선택한 경우</li>
+                <li>광고 제공을 위해 Google Mobile Ads SDK가 광고 관련 데이터를 Google에 전송하는 경우</li>
+            </ul>
+            <p>Google Mobile Ads SDK의 데이터 처리에 대한 자세한 내용은 Google의 문서를 참고할 수 있습니다.</p>
+            <ul>
+                <li>Google 개인정보처리방침: <a href="https://policies.google.com/privacy" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+                <li>Google Mobile Ads SDK 데이터 공개 안내: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener noreferrer">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>5. 권한 사용 안내</h2>
+            <p>Road Mark Dashcam은 다음 Android 권한을 사용할 수 있습니다.</p>
+            <ul>
+                <li>카메라 권한: 주행 영상을 녹화하기 위해 사용됩니다.</li>
+                <li>위치 권한: GPS HUD, GPS 로그, 클립 위치, 주소 표시를 위해 사용됩니다.</li>
+                <li>알림 권한: 녹화 중 포그라운드 서비스 알림을 표시하기 위해 사용됩니다.</li>
+                <li>다른 앱 위에 표시 권한: 녹화 중 앱이 백그라운드에 있을 때 줌 컨트롤을 표시하기 위해 사용됩니다.</li>
+                <li>인터넷 및 네트워크 상태 권한: 광고 표시 및 주소 정보 확인 등 네트워크 기능을 위해 사용될 수 있습니다.</li>
+            </ul>
+            <p>다른 앱 위에 표시 권한은 백그라운드 줌 버튼 표시 용도로만 사용됩니다. 이 권한을 허용하지 않아도 기본 녹화 기능은 사용할 수 있지만, 백그라운드 줌 버튼 기능은 제한됩니다.</p>
+        </section>
+
+        <section>
+            <h2>6. 광고 및 광고 ID</h2>
+            <p>Road Mark Dashcam은 Google AdMob 광고를 사용할 수 있습니다.</p>
+            <p>Google Mobile Ads SDK는 광고 제공, 광고 성과 측정, 분석, 부정 사용 방지를 위해 다음과 같은 정보를 수집하거나 공유할 수 있습니다.</p>
+            <ul>
+                <li>IP 주소</li>
+                <li>Android 광고 ID 등 기기 또는 기타 식별자</li>
+                <li>앱 실행, 탭, 광고 노출 등 앱 상호작용 정보</li>
+                <li>앱 및 SDK 성능 관련 진단 정보</li>
+                <li>IP 주소를 기반으로 추정되는 대략적인 위치 정보</li>
+            </ul>
+            <p>사용자는 Android 설정에서 광고 ID를 재설정하거나 삭제할 수 있습니다.</p>
+        </section>
+
+        <section>
+            <h2>7. 데이터 보관 및 삭제</h2>
+            <p>앱이 생성한 영상, 클립, GPS 로그, 앱 설정은 사용자의 기기에 저장되며, 사용자가 삭제하거나 앱의 저장 공간 정리 기능이 오래된 파일을 삭제할 때까지 보관될 수 있습니다.</p>
+            <p>사용자는 앱 안의 삭제 기능을 통해 영상과 클립을 삭제할 수 있습니다. 앱을 제거하면 앱 내부 저장소의 데이터도 삭제될 수 있습니다.</p>
+            <p>Road Mark Dashcam은 별도의 사용자 계정을 제공하지 않으므로, 계정 삭제 절차는 제공하지 않습니다.</p>
+        </section>
+
+        <section>
+            <h2>8. 아동의 개인정보</h2>
+            <p>Road Mark Dashcam은 아동을 대상으로 제공되는 앱이 아닙니다.</p>
+        </section>
+
+        <section>
+            <h2>9. 보안</h2>
+            <p>Road Mark Dashcam은 사용자의 영상과 설정을 기본적으로 기기 내에 저장합니다. 광고 SDK 등 외부 서비스와 통신하는 경우 해당 SDK 제공자의 보안 방식에 따라 데이터가 전송됩니다.</p>
+            <p>Google Mobile Ads SDK를 통해 전송되는 데이터는 Google의 정책과 SDK 동작에 따라 암호화되어 전송됩니다.</p>
+        </section>
+
+        <section>
+            <h2>10. 개인정보처리방침 변경</h2>
+            <p>본 개인정보처리방침은 앱 기능, 법령, 정책 변경에 따라 수정될 수 있습니다.</p>
+            <p>변경 사항은 본 페이지에 게시됩니다.</p>
+        </section>
+
+        <section>
+            <h2>11. 문의</h2>
+            <p>개인정보 처리와 관련한 문의는 아래 연락처로 보낼 수 있습니다.</p>
+            <p>문의: <a href="mailto:nlbo.developer@gmail.com">nlbo.developer@gmail.com</a></p>
+        </section>
+
+        <section lang="en" aria-labelledby="privacy-policy-en">
+            <h2 id="privacy-policy-en">Road Mark Dashcam Privacy Policy</h2>
+
+            <section class="meta" aria-label="Basic information">
+                <p>Effective date: 2026.01.01</p>
+                <p>Developer: nlbo.developer</p>
+                <p>Contact: <a href="mailto:nlbo.developer@gmail.com">nlbo.developer@gmail.com</a></p>
+            </section>
+
+            <section class="intro">
+                <p>Road Mark Dashcam is an Android dashcam app that allows users to record driving videos and manage location information and recording information together.</p>
+                <p>This Privacy Policy explains what information Road Mark Dashcam accesses, creates, stores, uses, and shares.</p>
+            </section>
+
+            <section>
+                <h2>1. Information Collected or Accessed</h2>
+                <p>Road Mark Dashcam may access or create the following information on the device to provide app features.</p>
+                <ul>
+                    <li>Camera video: Used to record driving videos as MP4 files.</li>
+                    <li>Location information: Used for video HUD, GPS logs, clip locations, and address display.</li>
+                    <li>Video and clip files: Video files recorded or extracted by the user.</li>
+                    <li>GPS logs and zoom event information: Used for video playback, clip extraction, and location confirmation features.</li>
+                    <li>App settings information: Used to store app settings such as recording quality, storage limit, language, and HUD display options.</li>
+                    <li>Advertising-related information: The Google Mobile Ads SDK may process device identifiers, advertising ID, IP address, app interaction information, and diagnostic information for ad delivery, ad measurement, and fraud prevention.</li>
+                </ul>
+                <p>Road Mark Dashcam does not require sign-up or login.</p>
+            </section>
+
+            <section>
+                <h2>2. Purpose of Use</h2>
+                <p>Road Mark Dashcam uses the above information only for the following purposes.</p>
+                <ul>
+                    <li>Recording and storing driving videos</li>
+                    <li>Providing a HUD that displays time and GPS information on videos</li>
+                    <li>Displaying GPS logs, locations, and address information</li>
+                    <li>Recording zoom events and extracting event-based clips</li>
+                    <li>Managing original videos and extracted clips</li>
+                    <li>Deleting, sharing, and exporting videos to the gallery</li>
+                    <li>Managing storage limits and cleaning up old videos</li>
+                    <li>Saving app settings</li>
+                    <li>Displaying ads, measuring ad performance, and preventing ad fraud</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>3. On-Device Storage</h2>
+                <p>Driving videos, extracted clips, GPS logs, zoom events, and app settings are stored by default on the user's device.</p>
+                <p>The developer does not upload the user's driving videos, GPS logs, or extracted clips to servers operated by the developer.</p>
+                <p>Users can delete stored videos and clips within the app. If the app is deleted, local app data may also be removed from the device. However, files exported to the gallery or shared with other apps may be stored separately according to the policies of the destination location or app.</p>
+            </section>
+
+            <section>
+                <h2>4. Sharing of Information</h2>
+                <p>Road Mark Dashcam does not directly sell or provide users' driving videos or location logs to third parties.</p>
+                <p>However, information may be transferred to external apps or services in the following cases.</p>
+                <ul>
+                    <li>When the user directly uses the video sharing feature</li>
+                    <li>When the user directly uses the gallery export feature</li>
+                    <li>When the user selects an external app such as a map app, playback app, or sharing target app</li>
+                    <li>When the Google Mobile Ads SDK sends advertising-related data to Google to provide ads</li>
+                </ul>
+                <p>For more information about data processing by the Google Mobile Ads SDK, please refer to Google's documents.</p>
+                <ul>
+                    <li>Google Privacy Policy: <a href="https://policies.google.com/privacy" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+                    <li>Google Mobile Ads SDK data disclosure guide: <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" rel="noopener noreferrer">https://developers.google.com/admob/android/privacy/play-data-disclosure</a></li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>5. Permissions</h2>
+                <p>Road Mark Dashcam may use the following Android permissions.</p>
+                <ul>
+                    <li>Camera permission: Used to record driving videos.</li>
+                    <li>Location permission: Used for GPS HUD, GPS logs, clip locations, and address display.</li>
+                    <li>Notification permission: Used to display a foreground service notification during recording.</li>
+                    <li>Display over other apps permission: Used to display zoom controls while recording when the app is in the background.</li>
+                    <li>Internet and network state permissions: May be used for network features such as ad display and address information lookup.</li>
+                </ul>
+                <p>The display over other apps permission is used only to display the background zoom button. Basic recording features can be used without granting this permission, but the background zoom button feature will be limited.</p>
+            </section>
+
+            <section>
+                <h2>6. Advertising and Advertising ID</h2>
+                <p>Road Mark Dashcam may use Google AdMob ads.</p>
+                <p>The Google Mobile Ads SDK may collect or share the following information for ad delivery, ad performance measurement, analytics, and fraud prevention.</p>
+                <ul>
+                    <li>IP address</li>
+                    <li>Device or other identifiers such as the Android advertising ID</li>
+                    <li>App interaction information such as app launches, taps, and ad impressions</li>
+                    <li>Diagnostic information related to app and SDK performance</li>
+                    <li>Approximate location information inferred from the IP address</li>
+                </ul>
+                <p>Users can reset or delete the advertising ID in Android settings.</p>
+            </section>
+
+            <section>
+                <h2>7. Data Retention and Deletion</h2>
+                <p>Videos, clips, GPS logs, and app settings created by the app are stored on the user's device and may be retained until the user deletes them or the app's storage cleanup feature deletes old files.</p>
+                <p>Users can delete videos and clips through the delete feature in the app. If the app is uninstalled, data in the app's internal storage may also be deleted.</p>
+                <p>Road Mark Dashcam does not provide separate user accounts, so it does not provide an account deletion procedure.</p>
+            </section>
+
+            <section>
+                <h2>8. Children's Privacy</h2>
+                <p>Road Mark Dashcam is not an app directed to children.</p>
+            </section>
+
+            <section>
+                <h2>9. Security</h2>
+                <p>Road Mark Dashcam stores users' videos and settings by default on the device. When communicating with external services such as advertising SDKs, data is transmitted according to the security methods of the SDK provider.</p>
+                <p>Data transmitted through the Google Mobile Ads SDK is encrypted in transit according to Google's policies and SDK behavior.</p>
+            </section>
+
+            <section>
+                <h2>10. Changes to This Privacy Policy</h2>
+                <p>This Privacy Policy may be revised due to changes in app features, laws, regulations, or policies.</p>
+                <p>Changes will be posted on this page.</p>
+            </section>
+
+            <section>
+                <h2>11. Contact</h2>
+                <p>For inquiries related to privacy, please contact us at the address below.</p>
+                <p>Contact: <a href="mailto:nlbo.developer@gmail.com">nlbo.developer@gmail.com</a></p>
+            </section>
+        </section>
+    </main>
 </body>
 </html>
